@@ -88,6 +88,7 @@ meng in cs from the university of cincinnati. now in las vegas, fuelled by a des
    sep  █░░░░░░░░░░░░░░░   74
    oct  █░░░░░░░░░░░░░░░   71
    nov  ████████████████ 1313
+   dec  ░░░░░░░░░░░░░░░░    0
 
   ────────────────────────────────────
    busiest month .. nov
