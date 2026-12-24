@@ -88,12 +88,12 @@ meng in cs from the university of cincinnati. now in las vegas, fuelled by a des
    sep  █░░░░░░░░░░░░░░░   74
    oct  █░░░░░░░░░░░░░░░   71
    nov  ████████████████ 1313
-   dec  █░░░░░░░░░░░░░░░   22
+   dec  █░░░░░░░░░░░░░░░   39
 
   ────────────────────────────────────
    busiest month .. nov
    longest streak . 16 days
-   total .......... 1787
+   total .......... 1804
 ```
 
 <!-- ALMANAC:END -->
