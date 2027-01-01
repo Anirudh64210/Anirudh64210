@@ -75,25 +75,14 @@ meng in cs from the university of cincinnati. now in las vegas, fuelled by a des
 <!-- ALMANAC:START -->
 
 ```
-  ── the almanac · 2026 ──────────────
+  ── the almanac · 2027 ──────────────
 
    jan  ░░░░░░░░░░░░░░░░    0
-   feb  ░░░░░░░░░░░░░░░░    0
-   mar  █░░░░░░░░░░░░░░░    1
-   apr  ███░░░░░░░░░░░░░   26
-   may  ███░░░░░░░░░░░░░   20
-   jun  █████░░░░░░░░░░░   38
-   jul  ████████████████  127
-   aug  ████████████░░░░   95
-   sep  █████████░░░░░░░   74
-   oct  ██░░░░░░░░░░░░░░   13
-   nov  ██████████░░░░░░   81
-   dec  ██████░░░░░░░░░░   46
 
   ────────────────────────────────────
-   busiest month .. jul
-   longest streak . 7 days
-   total .......... 521
+   busiest month .. jan
+   longest streak . 0 days
+   total .......... 0
 ```
 
 <!-- ALMANAC:END -->
